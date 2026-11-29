@@ -1,0 +1,9 @@
+{
+  "name": "breakwater",
+  "version": "0.1.0",
+  "description": "A senior QA for any codebase: coverage in every language, risk map, test only what changed, tests proven by mutation testing, API/E2E checks, bug reports and release sign-off.",
+  "author": { "name": "Saad Rupai" },
+  "homepage": "https://github.com/saadrupai/breakwater-plugin",
+  "license": "LicenseRef-Breakwater",
+  "keywords": ["qa", "testing", "test-coverage", "mutation-testing", "api-testing", "e2e", "microservices", "mcp"]
+}
